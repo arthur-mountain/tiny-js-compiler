@@ -12,11 +12,9 @@
   "main": "dist/compiler.js",
   "scripts": {
     "dev": "tsc --watch",
-    "start": "node dist/compiler.js",
     "build": "tsc",
-    "build:start": "npm run build && npm run start",
-    "test:lexer": "node dist/lexer/index.test.js",
-    "test:parser": "node dist/parser/index.test.js"
+    "start": "node dist/compiler.js",
+    "build:start": "npm run build && npm run start"
   },
   "devDependencies": {
     "@types/node": "^22.15.21",
